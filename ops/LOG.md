@@ -103,3 +103,4 @@
 - 2026-11-30 (content run ~17:10 UTC): no page shipped. All 3 unchecked queue items still blocked as logged; a new wave needs Semrush (not available in this session; listed in Vương's dashboard todo). No code change, so no build/test.
 - 2026-12-01 PDCA (monthly review): see towinglimits/ops/LOG.md 2026-12-01 for the four-site report. This site: no code change; blocked on the queue refill that needs Semrush (not enabled for scheduled runs).
 - 2026-12-01 (content run ~05:00 UTC): no page shipped. All 3 unchecked queue items still blocked as logged; a new wave needs Semrush (not available in this session; listed in Vương's dashboard todo). No code change, so no build/test.
+- 2026-12-01 (content run ~17:10 UTC): no page shipped. All 3 unchecked queue items still blocked as logged; a new wave needs Semrush (not available in this session). No code change, so no build/test.
