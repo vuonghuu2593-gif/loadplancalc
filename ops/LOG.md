@@ -115,3 +115,4 @@
 - 2026-12-06 (content run ~05:00 UTC): no page shipped. Same block as logged: all 3 unchecked queue items still blocked; a new wave needs Semrush (not available in this session). No code change, so no build/test.
 - 2026-12-07 (content run ~05:00 UTC): no page shipped. Same block as logged: all 3 unchecked queue items still blocked; a new wave needs Semrush (not available in this session). No code change, so no build/test.
 - 2026-12-07 (content run ~17:00 UTC): no page shipped. Same block as logged: all 3 unchecked queue items still blocked; a new wave needs Semrush (not available in this session). No code change, so no build/test.
+- 2026-12-08 (content run ~05:00 UTC): no page shipped. Same block as logged: all 3 unchecked queue items still blocked; a new wave needs Semrush (not available in this session). No code change, so no build/test.
