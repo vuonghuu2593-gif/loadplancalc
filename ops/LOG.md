@@ -152,3 +152,4 @@
 - 2026-12-26 (content run ~05:10 UTC): no page shipped. Same block as logged: queue items blocked / refill needs Semrush volumes; no Semrush tools in this scheduled session. No code change, so no build/test.
 - 2026-12-26 (content run ~17:10 UTC): no page shipped. Same block as logged: queue items blocked / refill needs Semrush volumes; no Semrush tools in this scheduled session. No code change, so no build/test.
 - AUDIT 2026-12-27: test-packer + test-planner pass; build OK; 28 sitemap URLs 200; robots/sitemap/ads.txt served, www→apex 301. Outbound source links from src/data: all 200 except 13 hapag-lloyd.com container pages that return 403 to bots (not a 404; figures not re-read this week).
+- 2026-12-27 (content run ~05:10 UTC): no page shipped. Same block as logged: queue items blocked / refill needs Semrush volumes; no Semrush tools in this scheduled session. No code change, so no build/test.
